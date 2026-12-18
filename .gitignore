@@ -1,0 +1,15 @@
+# Rust
+/target/
+
+# Node / cockpit
+node_modules/
+cockpit/dist/
+cockpit/test-results/
+cockpit/playwright-report/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
